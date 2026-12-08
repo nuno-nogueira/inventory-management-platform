@@ -1,7 +1,7 @@
-# Inventory & Warehouse Managemnet System
+# Inventory & Warehouse Management System
 
 ## 1. Project Overview
-A centralised inventory management platform is designed for small and medium-sized product-based businesses that manage inventory across multiple warehouses and retail locations.
+A centralised inventory management platform that is designed for small and medium-sized product-based businesses that manage inventory across multiple warehouses and retail locations.
 
 The platform aims to improve inventory visibility, accuracy and traceability by providing an unified system for managing products, suppliers, stock levels and inventory operations.
 
@@ -30,7 +30,7 @@ The application aims to address common inventory management and organisational p
 - **Difficulties Managing Multiple Locations:** lack of centralised information about warehouse and store operations;
 - **Poor Stock Monitoring:** difficulty identifying low-stock products, inventory discrepencies and stock distribution across locations.
 
-## 4. Initial constrains and limitations
+## 4. Initial constraints and limitations
 To maintain a manageable initial scope, the application will follow these contraints:
 
 - the platform will initially support one company rather than multiple independent organisations;
@@ -44,10 +44,10 @@ To maintain a manageable initial scope, the application will follow these contra
 ## 5. Features outside the scope
 The initial version will focus on inventory management and essential warehouse operations. More detailed features will be excluded to avoid introducing unnecessary complexity in the initial state of the application. The main features outside of the scope for the time being are:
 
-- **Advanced Warehouse Management and Automatiom:** barcode and RFID hardware integration and automated warehouse systems and robotics; 
+- **Advanced Warehouse Management and Automation:** barcode and RFID hardware integration and automated warehouse systems and robotics; 
 - **Advanced Inventory Management:** automatic inventory forecasting, complex inventory optimisation algorithms and product expiration date management;
 - **Sales, Accounting and Financial Management:** complete sales order management including details such as invoicing, billing, payment processing and payroll management;
-- **Advanced Logistics and Distribution:** transpotation management and delivery route optimisation.
+- **Advanced Logistics and Distribution:** transportation management and delivery route optimisation.
 
 ## 6. Initial features and priorities
 The initial features are organised according to their implementation priority.
