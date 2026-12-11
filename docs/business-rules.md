@@ -77,7 +77,7 @@ The main areas covered are:
 
 **BR-PROD-0014:** Important product information changes must be traceable through audit logging.
 
-**BR-PROD-0015:** Changes to sensitive information, including SKU and base units of measurement, must undergo appropriate validation to preserve historical and inventory consistency.
+**BR-PROD-0015:** Changes to sensitive information, such as base units of measurement, must undergo appropriate validation to preserve historical and inventory consistency.
 
 **BR-PROD-0016:** Inventory quantity corrections must be performed through stock adjustment operations rather than changes to product information.
 
@@ -167,91 +167,88 @@ The main areas covered are:
 | Issued | Purchase order has been sent to the supplier. |
 | Partially Received | Some products have arrived, but outstanding quantities remain |
 | Fully Received | All ordered quantities have been received. |
-| Closed | Purchasing and delivery acitvities have been completed or otherwise resolved. |
 | Cancelled | The purchase order has been cancelled under the applicable conditions. |
 
 **BR-PO-009:** The application must prevent invalid purchase order status transitions.
 
 **BR-PO-010:** A partially received purchase order must retain its previously received quantities and outstanding quantities.
 
-**BR-PO-011:** A purchase order may be closed when all ordered quantities have been received or remaining outstanding quantities have been formally resolved.
-
 ### 4.3. Partial Deliveries and Under-Receipt Tolerance
-**BR-PO-012:** Purchase orders must support multiple supplier deliveries.
+**BR-PO-013:** Purchase orders must support multiple supplier deliveries.
 
-**BR-PO-013:** The application must allow suppliers to deliver fewer products than originally ordered.
+**BR-PO-014:** The application must allow suppliers to deliver fewer products than originally ordered.
 
-**BR-PO-014:** Each delivery must record its actual received quantities.
+**BR-PO-015:** Each delivery must record its actual received quantities.
 
-**BR-PO-015:** The outstanding quantity of each purchase order line must be calculated from the ordered quantity and total confirmed received quantity, taking any formally cancelled quantities into account.
+**BR-PO-016:** The outstanding quantity of each purchase order line must be calculated from the ordered quantity and total confirmed received quantity, taking any formally cancelled quantities into account.
 
-**BR-PO-016:** Purchase orders with outstanding quantities must remain partially received until those quantities are fulfilled or otherwise resolved.
+**BR-PO-017:** Purchase orders with outstanding quantities must remain partially received until those quantities are fulfilled or otherwise resolved.
 
-**BR-PO-017:** Received quantities must not exceed remaining ordered quantities without an explicitly authorised exception and recorded discrepancy.
+**BR-PO-018:** Received quantities must not exceed remaining ordered quantities without an explicitly authorised exception and recorded discrepancy.
 
-**BR-PO-018:**: The application must support a configurable under-receipt tolerance, initially set to 10%.
+**BR-PO-019:**: The application must support a configurable under-receipt tolerance, initially set to 10%.
 
-**BR-PO-019:** The under-receipt percentage must be calculated separately for each purchase order line, based on the difference between its ordered quantity and total confirmed received quantity.
+**BR-PO-020:** The under-receipt percentage must be calculated separately for each purchase order line, based on the difference between its ordered quantity and total confirmed received quantity.
 
-**BR-PO-020:** A purchase order line with an under-receipt percentage within the configured tolerance may be considered a short-closure.
+**BR-PO-021:** A purchase order line with an under-receipt percentage within the configured tolerance may be considered a short-closure.
 
-**BR-PO-021:** Short-closure within the tolerance requires confirmation from the supplier that the remaining quantity will not be delivered and a recorded decision by the Procurement Manager.
+**BR-PO-022:** Short-closure within the tolerance requires confirmation from the supplier that the remaining quantity will not be delivered and a recorded decision by the Procurement Manager.
 
-**BR-PO-022:** The under-receipt tolerance must not automatically remove outstanding quantities without the required supplier confirmation and procurement decision.
+**BR-PO-023:** The under-receipt tolerance must not automatically remove outstanding quantities without the required supplier confirmation and procurement decision.
 
 ### 4.4. Supplier Shortfall Review
 
-**BR-PO-023:** Outstanding quantities exceeding the under-receipt tolerance but remaining below 50% of the ordered quantity must be reviewed by the Procurement Manager.
+**BR-PO-024:** Outstanding quantities exceeding the under-receipt tolerance but remaining below 50% of the ordered quantity must be reviewed by the Procurement Manager.
 
-**BR-PO-024:** The Procurement Manager must determine whether the outstanding quantity should remain open for subsequent delivery or be closed, subject to supplier agreement.
+**BR-PO-025:** The Procurement Manager must determine whether the outstanding quantity should remain open for subsequent delivery.
 
-**BR-PO-025:** A shortage of 50% or more of an individual purchase order line's ordered quantity must be flagged as a major supplier shortfall.
+**BR-PO-026:** A shortage of 50% or more of an individual purchase order line's ordered quantity must be flagged as a major supplier shortfall.
 
-**BR-PO-026:** Major supplier shortfalls require Procurement Manager review.
+**BR-PO-027:** Major supplier shortfalls require Procurement Manager review.
 
-**BR-PO-027:** Major supplier shortfall reviews must record the decision, reason and relevant supplier communication or agreement.
+**BR-PO-028:** Major supplier shortfall reviews must record the decision, reason and relevant supplier communication or agreement.
 
-**BR-PO-028:** The 50% major-shortfall threshold must be evaluated separately for each purchase order line.
+**BR-PO-029:** The 50% major-shortfall threshold must be evaluated separately for each purchase order line.
 
-**BR-PO-029:** The major-shortfall review requirement must not prevent the company from recording and confirming the products that were physically received and verified.
+**BR-PO-030:** The major-shortfall review requirement must not prevent the company from recording and confirming the products that were physically received and verified.
 
 ### 4.4. Purchase Order Cancellation
 
-**BR-PO-030:** Draft purchase orders may be edited or deleted by authorised users.
+**BR-PO-031:** Draft purchase orders may be edited or deleted by authorised users.
 
-**BR-PO-031:** Issued purchase orders mustn't be permanently deleted.
+**BR-PO-032:** Issued purchase orders mustn't be permanently deleted.
 
-**BR-PO-032:** Cancellation of an issued purchased order or its outstanding quantities is only allowed when the supplier agrees to said cancellation.
+**BR-PO-033:** Cancellation of an issued purchased order or its outstanding quantities is only allowed when the supplier agrees to said cancellation.
 
-**BR-PO-033:** Cancellation of outstanding quantities may only be considered when the remaining quantity cannot or will not be fulfilled.
+**BR-PO-034:** Cancellation of outstanding quantities may only be considered when the remaining quantity cannot or will not be fulfilled.
 
-**BR-PO-034:** Previously confirmed receiving quantities must remain recorded when a partially received purchase order is cancelled.
+**BR-PO-035:** Previously confirmed receiving quantities must remain recorded when a partially received purchase order is cancelled.
 
-**BR-PO-035:** Only outstanding quantities may be cancelled after partial delivery.
+**BR-PO-036:** Only outstanding quantities may be cancelled after partial delivery.
 
-**BR-PO-036:** Cancellation reasons and relevant supplier agreement details must be recorded.
+**BR-PO-037:** Cancellation reasons and relevant supplier agreement details must be recorded.
 
-**BR-PO-037:** Cancellation must not remove previously confirmed receiving records or their associated stock movements.
+**BR-PO-038:** Cancellation must not remove previously confirmed receiving records or their associated stock movements.
 
 ### 4.5. Goods Receiving Confirmation
 
-**BR-PO-038:** Warehouse Employees are responsible for performing physicial goods receiving operations and recording actual received quantities.
+**BR-PO-039:** Warehouse Employees are responsible for performing physicial goods receiving operations and recording actual received quantities.
 
-**BR-PO-039:** Normal deliveries matching the purchase order may be confirmed by an authorised Warehouse Employee without additional Warehouse Manager approval.
+**BR-PO-040:** Normal deliveries matching the purchase order may be confirmed by an authorised Warehouse Employee without additional Warehouse Manager approval.
 
-**BR-PO-040** Normal partial delieries may be confirmed by an authorised Warehouse Employee without additional Warehouse Manager approval.
+**BR-PO-041** Normal partial delieries may be confirmed by an authorised Warehouse Employee without additional Warehouse Manager approval.
 
-**BR-PO-041:** A normal partial delivery must update inventory for the confirmed received quantities while preserving the outstanding quantities in the purchase order.
+**BR-PO-042:** A normal partial delivery must update inventory for the confirmed received quantities while preserving the outstanding quantities in the purchase order.
 
-**BR-PO-042:** Deliveries containing damaged products, incorrect products, unexplained quantity differences or other exceptional conditions require Warehouse Manager review for the affected quantities before final confirmation.
+**BR-PO-043:** Deliveries containing damaged products, incorrect products, unexplained quantity differences or other exceptional conditions require Warehouse Manager review for the affected quantities before final confirmation.
 
-**BR-PO-043:** Unaffected and verified quantities may be processed independently when their receipt has been confirmed.
+**BR-PO-044:** Unaffected and verified quantities may be processed independently when their receipt has been confirmed.
 
-**BR-PO-044:** Major supplier shortfalls of 50% or more require Procurement Manager review in addition to the applicable warehouse receiving process.
+**BR-PO-045:** Major supplier shortfalls of 50% or more require Procurement Manager review in addition to the applicable warehouse receiving process.
 
-**BR-PO-045:** Only confirmed received quantities must be reflected in the corresponding inventory balances.
+**BR-PO-046:** Only confirmed received quantities must be reflected in the corresponding inventory balances.
 
-**BR-PO-046:** Confirmed goods receiving operations must generate corresponding stock movements.
+**BR-PO-047:** Confirmed goods receiving operations must generate corresponding stock movements.
 
 ## 5. Inventory Management
 ### 5.1. Initial Stock Registration
@@ -281,7 +278,6 @@ The main areas covered are:
 | -- | -- | -- |
 | Available | Products physically present and suitable for normal operations. | Yes |
 | Damaged/Unavailable | Product physically present but unsuitable for normal operations or awaiting inspection. | No |
-| Missing | Products expected in inventory records but not physically located. This represents an unresolved discrepancy. | No |
 
 **BR-INV-011:** Damaged or unavailable products must not be included in available inventory.
 
@@ -423,6 +419,8 @@ The main areas covered are:
 **BR-ADJ-025:** Stocktaking and reconciliation records must preserve the stocktaking reference, inventory location, products, expected quantities, physically counted quantities, differences, reasons and relevant approval information.
 
 **BR-ADJ-026:** Submitted stocktaking records and approved stock adjustments must not be permanently deleted.
+
+**BR-ADJ-027:** The application must account for legitimate inventory movements occurring during an active stocktaking session so that operations performed after the initial inventory snapshot do not generate false inventory discrepancies.
 
 ## 8. User Management and Access Permissions
 **BR-USER-001:** The initial application must support the following roles:

@@ -90,7 +90,7 @@ The Warehouse Employee is responsible for:
 | Feature | View | Create | Update | Delete |
 |--|--|--|--|--|
 | Register products and product information | A, P, W, E | E | A, P | - |
-| Register product categories | A, P, W, E | A, P | A, P | - |
+| Register product categories | A, P, W, E | A, P , W| A, P, W | - |
 | Maintain product information and SKU codes | A, P, W, E | A, P | A, P | - |
 | Register and maintain suppliers | A, P, W, E | A, P | A, P | - | 
 | Associate suppliers with products | A, P, W, E | P | P | - |
@@ -106,7 +106,7 @@ The Warehouse Employee is responsible for:
 | Register and maintain company-owned stores | A, P, W, E | A | A | - |
 | Maintain store information | A, P, W, E | A | A | - |
 | Monitor inventory independently for each location | A, P, W, E | System | System | - |
-| View consolidated inventory across locations | A, P, W, E | System | System | - |
+| View consolidated inventory across locations | A, P, W, E (location-based access) | System | System | - |
 | Configure minimum stock thresholds | A, W | A, W | A, W | - |
 
 ### 4.3. Purchase Orders and Goods Receiving
@@ -122,7 +122,7 @@ The Warehouse Employee is responsible for:
 | Compare ordered and received quantities | A, P, W, E | System | System | - |
 | Register partial deliveries | A, P, W, E | E | E (before confirmation) | - |
 | Record delivery discrepancies | A, P, W, E | E | E (before submission) | - |
-| Confirm received quantities and authorise stock posting | A, P, W, E | - | W | - |
+| Confirm received quantities and authorise stock posting | A, P, W, E | - | W, E (when order is fully delivered) | - |
 
 ### 4.4. Inventory Management
 | Feature | View | Create | Update | Delete |
